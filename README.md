@@ -1,143 +1,96 @@
-<<<<<<< HEAD
-# ArenaKu - Reservasi Lapangan Bola Mini
+ - Reservasi Lapangan Bola Mini
 
-Proyek PHP + MySQLi, database `uaspwdsms3`. Dikerjakan 3 orang, tiap orang memegang file dan tabelnya sendiri.
+Aplikasi web reservasi lapangan bola mini dengan PHP dan MySQLi. Nama database: uaspwdsms3. Dikerjakan 3 orang, tiap orang memegang file dan tabelnya sendiri.
 
-## Tim
+Repo GitHub: https://github.com/rifkilutfi602-rgb/Reservasi_lapangan
 
-| Nama | Peran | Bagian |
-|---|---|---|
-| Rifky | Project Manager (PM), pemilik repo | Orang 1 - Dasar dan Login |
-| Farah | Anggota | Orang 2 - Modul Lapangan |
-| Akbar | Anggota | Orang 3 - Modul Reservasi |
+TIM
 
-Tugas PM (Rifky): membuat repo dan mengundang anggota, mengecek hasil kerja, merge pull request, dan memastikan
-semua bagian tergabung dan jalan sebelum dikumpulkan.
+Rifky, Project Manager, Orang 1 (Dasar dan Login), branch orang-1
 
-## Pembagian Tugas
+Farah, Orang 2 (Modul Lapangan), branch orang-2
 
-**Orang 1 - Rifky (PM) - Dasar dan Login**
-- Tabel: `users`
-- File: `koneksi.php`, `fungsi.php`, `auth.php`, `login.php`, `proses_login.php`, `logout.php`, `buat_admin.php`, `test_koneksi.php`, `layout_atas.php`, `layout_bawah.php`
-- Tampilan: `assets/css/style.css`, `assets/js/script.js`
-- Tugas: koneksi database, login, logout, proteksi halaman
+Akbar, Orang 3 (Modul Reservasi), branch orang-3
 
-**Orang 2 - Farah - Modul Lapangan**
-- Tabel: `lapangan`
-- File: `data_lapangan.php`, `form_lapangan.php`, `edit_lapangan.php`, `_form_lapangan.php`, `proses_lapangan.php`, `hapus_lapangan.php`
-- Tugas: tampil, tambah, ubah, hapus, dan cari data lapangan
+PEMBAGIAN TUGAS
 
-**Orang 3 - Akbar - Modul Reservasi**
-- Tabel: `reservasi`
-- File: `data_reservasi.php`, `form_reservasi.php`, `proses_reservasi.php`, `proses_status.php`
-- Tugas: buat reservasi, cek jadwal bentrok, hitung total biaya, tandai Selesai atau Dibatalkan
+Orang 1 - Rifky - Dasar dan Login
 
-## Repository GitHub
+Tabel: users
 
-Nama repo: `lapangan_bola` (https://github.com/rifkilutfi602-rgb/lapangan_bola)
+File: koneksi.php, fungsi.php, auth.php, login.php, proses_login.php, logout.php, buat_admin.php, test_koneksi.php, layout_atas.php, layout_bawah.php, assets/css/style.css, assets/js/script.js
 
-### 1. Membuat repo (dikerjakan Rifky sebagai PM, sekali saja)
+Tugas: koneksi database, login, logout, proteksi halaman, tampilan. Sebagai PM, Rifky juga mengundang anggota, merge pull request, dan memastikan semua bagian jalan sebelum dikumpulkan.
 
-Di github.com klik **New repository**, lalu isi:
+Orang 2 - Farah - Modul Lapangan
 
-| Isian | Nilai |
-|---|---|
-| Owner | akun Rifky |
-| Repository name | `lapangan_bola` |
-| Description | `Buat UAS PWD Semester 3` |
-| Visibility | Public |
-| Add README | On |
-| Add .gitignore | No .gitignore |
-| Add license | No license |
-| Hash algorithm | SHA-1 (bawaan, jangan diubah) |
+Tabel: lapangan
 
-Klik **Create repository**.
+File: data_lapangan.php, form_lapangan.php, edit_lapangan.php, _form_lapangan.php, proses_lapangan.php, hapus_lapangan.php
 
-### 2. Mengundang anggota (Rifky)
+Tugas: tampil, tambah, ubah, hapus, dan cari data lapangan.
 
-Di repo: **Settings** > **Collaborators** > **Add people**, lalu masukkan username GitHub Farah dan Akbar.
-Mereka menerima undangan lewat email, dan harus klik **Accept invitation** dulu.
+Orang 3 - Akbar - Modul Reservasi
 
-### 3. Mengisi proyek awal (Rifky)
+Tabel: reservasi
 
-Pasang Git dulu (https://git-scm.com). Pertama kali memakai Git, jalankan sekali:
+File: data_reservasi.php, form_reservasi.php, proses_reservasi.php, proses_status.php
 
-```
-git config --global user.name "Nama Anda"
-git config --global user.email "email@anda.com"
-```
+Tugas: buat reservasi, cek jadwal bentrok, hitung total biaya, tandai Selesai atau Dibatalkan.
 
-Lalu di terminal:
+Detail tugas, cara uji, dan bahan presentasi tiap orang ada di folder tugas. Panduan Git lengkap ada di file PANDUAN_GIT.md.
 
-```
-cd C:\laragon\www
-git clone https://github.com/rifkilutfi602-rgb/lapangan_bola.git uas-pwdsms3
-```
+DATABASE DI LARAGON
 
-Salin seluruh isi folder `gabungan-siap-jalan` ke dalam `C:\laragon\www\uas-pwdsms3` (timpa README.md bawaan GitHub), lalu:
+1. Start All di Laragon, lalu buka http://localhost/phpmyadmin
 
-```
-cd uas-pwdsms3
-git add .
-git commit -m "Proyek awal"
-git push
-```
+2. Klik tab SQL, lalu jalankan isi file ini berurutan: database/01_dasar_users.sql, database/02_lapangan.sql, database/03_reservasi.sql. Atau cukup database/00_semua_sekaligus.sql sekali jalan.
 
-### 4. Cara kerja Rifky, Farah, dan Akbar
+3. Untuk mengulang dari awal, jalankan database/99_hapus_database.sql, lalu ulangi langkah 2.
 
-Sekali di awal, ambil proyek dari GitHub:
+MENJALANKAN PROYEK
 
-```
-cd C:\laragon\www
-git clone https://github.com/rifkilutfi602-rgb/lapangan_bola.git uas-pwdsms3
-cd uas-pwdsms3
-git checkout -b orang-2
-```
+1. Letakkan proyek di C:\laragon\www\uas-pwdsms3
 
-(Rifky memakai `orang-1`, Farah `orang-2`, Akbar `orang-3`.)
+2. Buka http://localhost/uas-pwdsms3/buat_admin.php satu kali untuk membuat akun admin. Jangan hapus file ini di laptop sendiri. Rifky yang menghapusnya dari main sebelum dikumpulkan.
+
+3. Login di http://localhost/uas-pwdsms3/login.php dengan username admin dan password admin123.
+
+MENGAMBIL PROYEK DARI GITHUB
+
+Pertama kali memakai Git, isi nama dan email dulu:
+
+    git config --global user.name "Nama Anda"
+    git config --global user.email "email@anda.com"
+
+Ambil proyek dan buat branch sendiri (ganti orang-2 sesuai bagian masing-masing):
+
+    cd C:\laragon\www
+    git clone https://github.com/rifkilutfi602-rgb/Reservasi_lapangan.git uas-pwdsms3
+    cd uas-pwdsms3
+    git checkout -b orang-2
 
 Setiap selesai mengerjakan sesuatu:
 
-```
-git add .
-git commit -m "Tulis apa yang dikerjakan"
-git push -u origin orang-2
-```
+    git add .
+    git commit -m "Tulis apa yang dikerjakan"
+    git push -u origin orang-2
 
-Lalu buka repo di GitHub, klik **Compare & pull request**, dan Rifky (PM) menekan **Merge pull request**.
-Karena tiap orang hanya mengubah file bagiannya sendiri, merge tidak akan bentrok.
+Lalu buka repo di GitHub, klik Compare and pull request, dan Rifky yang menekan Merge pull request.
 
-Setelah ada yang di-merge, semua orang memperbarui kodenya:
+Setelah ada yang di-merge, perbarui kode di laptop masing-masing:
 
-```
-git checkout main
-git pull
-git checkout orang-2
-git merge main
-```
+    git checkout main
+    git pull
+    git checkout orang-2
+    git merge main
 
-Kalau `git push` ditolak dengan pesan "rejected", jalankan `git pull` dulu, lalu push lagi.
+Kalau git push ditolak dengan pesan rejected, jalankan git pull dulu, lalu push lagi.
 
-## Database di Laragon
+ATURAN KERJA
 
-1. Start All di Laragon, buka `http://localhost/phpmyadmin`.
-2. Tab **SQL**, jalankan berurutan: `database/01_dasar_users.sql`, lalu `02_lapangan.sql`, lalu `03_reservasi.sql`.
-   (Atau cukup `00_semua_sekaligus.sql` sekali jalan.)
-3. Mengulang dari awal: jalankan `99_hapus_database.sql`, lalu ulangi langkah 2.
+Edit hanya file bagian sendiri. Di baris kedua tiap file ada komentar Penanggung jawab.
 
-Di dalam repo, file SQL gabungan ada di `database.sql`.
+Butuh fungsi baru di fungsi.php? Minta ke Rifky.
 
-## Menjalankan
-
-1. Pastikan proyek ada di `C:\laragon\www\uas-pwdsms3`.
-2. Buka `http://localhost/uas-pwdsms3/buat_admin.php` sekali, lalu hapus file itu.
-3. Login di `http://localhost/uas-pwdsms3/login.php` dengan `admin` / `admin123`.
-
-## Aturan Kerja
-
-- Edit hanya file bagian sendiri (ada komentar `Penanggung jawab` di baris kedua tiap file).
-- Butuh fungsi baru di `fungsi.php`? Minta ke Rifky (Orang 1).
-- Jangan langsung push ke `main`, selalu lewat branch dan pull request.
-=======
-# Reservasi_lapangan
->>>>>>> ba05d9bfbc1ff4309d4b4df8d57de8bc072f2921
+Jangan langsung push ke main. Selalu lewat branch sendiri dan pull request.
