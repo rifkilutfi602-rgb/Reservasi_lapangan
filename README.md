@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ArenaKu - Reservasi Lapangan Bola Mini
 
 Proyek PHP + MySQLi, database `uaspwdsms3`. Dikerjakan 3 orang, tiap orang memegang file dan tabelnya sendiri.
@@ -137,3 +138,6 @@ Di dalam repo, file SQL gabungan ada di `database.sql`.
 - Edit hanya file bagian sendiri (ada komentar `Penanggung jawab` di baris kedua tiap file).
 - Butuh fungsi baru di `fungsi.php`? Minta ke Rifky (Orang 1).
 - Jangan langsung push ke `main`, selalu lewat branch dan pull request.
+=======
+# Reservasi_lapangan
+>>>>>>> ba05d9bfbc1ff4309d4b4df8d57de8bc072f2921
