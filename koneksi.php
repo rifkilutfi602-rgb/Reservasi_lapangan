@@ -1,5 +1,5 @@
 <?php
-mysqli_connect(MYSQLI_REPORT_OFF);
+mysqli_report(MYSQLI_REPORT_OFF);
 
 $db_host = "Localhost";
 $db_user ="root";
