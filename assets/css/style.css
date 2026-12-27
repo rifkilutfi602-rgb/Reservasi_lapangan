@@ -1,11 +1,11 @@
 :root {
-  --bg: #f4f5f7;
+  --bg: #f6f7f9;
   --card: #ffffff;
   --text: #1f2937;
   --muted: #6b7280;
-  --border: #d1d5db;
-  --primary: #1f7a3e;
-  --primary-hover: #175d2f;
+  --border: #e5e7eb;
+  --primary: #16a34a;
+  --primary-hover: #15803d;
   --danger-bg: #fef2f2;
   --danger-text: #b91c1c;
   --info-bg: #eff6ff;
@@ -18,101 +18,12 @@
 
 body {
   margin: 0;
-  font-family: Arial, system-ui, -apple-system, sans-serif;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.5;
 }
 
-/* Halaman login */
-body.login-page,
-.auth-page {
-  min-height: 100vh;
-  margin: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 16px;
-  background: var(--bg);
-}
-
-.login-box,
-.auth-card {
-  width: 100%;
-  max-width: 340px;
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 22px;
-}
-
-.login-box h2,
-.auth-card h1 {
-  margin: 0 0 14px;
-  font-size: 20px;
-  text-align: center;
-}
-
-.subtitle {
-  margin: 0 0 16px;
-  color: var(--muted);
-  font-size: 14px;
-}
-
-.login-box label,
-.form-group label {
-  display: block;
-  margin-bottom: 5px;
-  font-size: 14px;
-  text-align: left;
-}
-
-.login-box input[type="text"],
-.login-box input[type="password"],
-.form-group input,
-.form-group select,
-.form-group textarea {
-  width: 100%;
-  padding: 9px 10px;
-  margin-bottom: 12px;
-  border: 1px solid var(--border);
-  border-radius: 5px;
-  font-size: 14px;
-  background: var(--card);
-  color: var(--text);
-}
-
-.login-box input[type="text"]:focus,
-.login-box input[type="password"]:focus,
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-  outline: 2px solid rgba(31, 122, 62, 0.25);
-  border-color: var(--primary);
-}
-
-.login-box input[type="submit"],
-.btn {
-  display: inline-block;
-  width: 100%;
-  padding: 10px 14px;
-  border: 0;
-  border-radius: 5px;
-  background: var(--primary);
-  color: #fff;
-  font-size: 14px;
-  font-weight: 600;
-  text-decoration: none;
-  text-align: center;
-  cursor: pointer;
-}
-
-.login-box input[type="submit"]:hover,
-.btn:hover {
-  background: var(--primary-hover);
-}
-
-/* Header & navigasi */
 .container {
   max-width: 980px;
   margin: 0 auto;
@@ -135,19 +46,9 @@ body.login-page,
 }
 
 .brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 0;
   font-weight: 700;
   text-decoration: none;
   color: var(--text);
-}
-
-.brand svg,
-.brand::before,
-.brand::after {
-  display: none;
-  content: none;
 }
 
 .nav {
@@ -180,20 +81,80 @@ body.login-page,
   cursor: pointer;
 }
 
-/* Alert & footer */
-.alert {
-  padding: 10px 12px;
-  border-radius: 6px;
-  font-size: 13px;
-  margin-bottom: 14px;
+/* Login */
+body.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
 }
 
-.alert-error {
+.login-box {
+  width: 100%;
+  max-width: 340px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.login-box h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+
+.login-box label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"] {
+  width: 100%;
+  padding: 9px 11px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+.login-box input[type="text"]:focus,
+.login-box input[type="password"]:focus {
+  outline: 2px solid rgba(22, 163, 74, 0.25);
+  border-color: var(--primary);
+}
+
+.login-box input[type="submit"] {
+  width: 100%;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 7px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-box input[type="submit"]:hover {
+  background: var(--primary-hover);
+}
+
+.pesan {
+  margin: 0 0 12px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.pesan.error {
   background: var(--danger-bg);
   color: var(--danger-text);
 }
 
-.alert-info {
+.pesan.info {
   background: var(--info-bg);
   color: var(--info-text);
 }

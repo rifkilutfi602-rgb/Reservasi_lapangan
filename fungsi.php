@@ -8,8 +8,8 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 const DAFTAR_STATUS_LAPANGAN = ["Tersedia", "Perawatan"];
-const JAM_BUKA   = 8;   // lapangan buka pukul 08.00
-const JAM_TUTUP  = 22;  // lapangan tutup pukul 22.00
+const JAM_BUKA   = 0;   // lapangan buka 24 jam (00.00)
+const JAM_TUTUP  = 24;  // lapangan tutup pukul 24.00
 const MAKS_DURASI = 4;  // maksimal 4 jam per reservasi
 
 // Mengamankan teks sebelum dicetak ke HTML (cegah XSS)
