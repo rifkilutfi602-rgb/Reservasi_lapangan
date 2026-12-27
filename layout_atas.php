@@ -12,7 +12,7 @@ $nama_user     = $_SESSION["nama_lengkap"] ?? $_SESSION["username"] ?? "admin";
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title><?= e($page_title) ?> - ArenaKu</title>
-  <link rel="stylesheet" href="assets/css/style.css?v=2">
+  <link rel="stylesheet" href="assets/css/style.css?v=3">
 </head>
 <body>
   <header class="topbar">

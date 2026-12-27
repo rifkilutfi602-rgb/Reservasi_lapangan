@@ -4,7 +4,7 @@
 ?>
 <form action="proses_lapangan.php" method="post" class="form kartu-form" novalidate>
     <?php if ($mode === "ubah") { ?>
-        <input type="hidden" name="id" value="<?= (int) $data["id"] ?>">
+        <input type="hidden" name="id" value="<?= e((int) ($data["id"] ?? 0)) ?>">
     <?php } ?>
 
     <div class="field">

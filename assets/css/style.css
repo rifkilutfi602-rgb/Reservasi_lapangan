@@ -1,18 +1,21 @@
-/* style.css - ArenaKu (sederhana, rapi, hijau muda dan putih) */
+/* style.css - ArenaKu (sederhana, rapi, biru dan oranye) */
 
 :root {
   --putih: #ffffff;
-  --hijau-50: #f3fbf5;
-  --hijau-100: #e2f5e7;
-  --hijau-200: #c5eace;
-  --hijau-300: #a2dcb0;
-  --hijau-400: #7fcf95;
-  --hijau-500: #5dbb78;
-  --hijau-700: #2f7a4a;
-  --hijau-900: #14402a;
-  --teks: #14402a;
-  --teks-redup: #4f7a62;
-  --garis: #d3ecdb;
+  --biru-50: #f0f6ff;
+  --biru-100: #dbeafe;
+  --biru-200: #bfdbfe;
+  --biru-300: #93c5fd;
+  --biru-700: #1d4ed8;
+  --biru-900: #1e3a5f;
+  --oranye-100: #ffedd5;
+  --oranye-300: #fdba74;
+  --oranye-400: #fb923c;
+  --oranye-500: #f97316;
+  --oranye-900: #431407;
+  --teks: #1e3a5f;
+  --teks-redup: #4b6584;
+  --garis: #cbdcf2;
   --merah: #b3402f;
   --merah-muda: #fdecea;
   --radius: 10px;
@@ -27,7 +30,7 @@ body {
   font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, Arial, sans-serif;
   font-size: 15px;
   line-height: 1.5;
-  background: var(--hijau-50);
+  background: var(--biru-50);
   color: var(--teks);
 }
 
@@ -36,6 +39,7 @@ h1 {
   font-size: 26px;
   font-weight: 800;
   letter-spacing: -0.3px;
+  color: var(--biru-900);
 }
 
 h2 {
@@ -67,14 +71,14 @@ small {
 }
 
 :focus-visible {
-  outline: 3px solid var(--hijau-700);
+  outline: 3px solid var(--biru-700);
   outline-offset: 2px;
 }
 
 /* ---------- Header / Navbar atas ---------- */
 .topbar {
   background: var(--putih);
-  border-bottom: 2px solid var(--hijau-200);
+  border-bottom: 2px solid var(--biru-200);
   position: relative;
 }
 
@@ -89,7 +93,7 @@ small {
 }
 
 .brand {
-  color: var(--hijau-700);
+  color: var(--biru-700);
   font-weight: 800;
   font-size: 20px;
   letter-spacing: -0.3px;
@@ -121,12 +125,13 @@ small {
 }
 
 .nav-links a:hover {
-  background: var(--hijau-100);
+  background: var(--biru-100);
+  color: var(--biru-700);
 }
 
 .nav-links a.aktif {
-  background: var(--hijau-400);
-  color: var(--hijau-900);
+  background: var(--oranye-400);
+  color: var(--oranye-900);
   font-weight: 700;
 }
 
@@ -146,9 +151,9 @@ small {
   display: inline-block;
   padding: 6px 14px;
   border-radius: 8px;
-  border: 1.5px solid var(--hijau-300);
+  border: 1.5px solid var(--biru-300);
   background: var(--putih);
-  color: var(--hijau-900);
+  color: var(--biru-700);
   text-decoration: none;
   font-size: 13px;
   font-weight: 700;
@@ -156,16 +161,16 @@ small {
 }
 
 .btn-logout:hover {
-  background: var(--hijau-100);
+  background: var(--biru-100);
 }
 
 .nav-toggle {
   display: none;
   padding: 6px 12px;
-  border: 1.5px solid var(--hijau-300);
+  border: 1.5px solid var(--biru-300);
   border-radius: 8px;
   background: var(--putih);
-  color: var(--hijau-900);
+  color: var(--biru-900);
   font: inherit;
   font-size: 14px;
   font-weight: 600;
@@ -212,22 +217,22 @@ small {
 }
 
 .btn {
-  background: var(--hijau-400);
-  color: var(--hijau-900);
+  background: var(--oranye-400);
+  color: var(--oranye-900);
 }
 
 .btn:hover {
-  background: var(--hijau-500);
+  background: var(--oranye-500);
 }
 
 .btn-garis {
   background: var(--putih);
-  color: var(--hijau-900);
-  border-color: var(--hijau-300);
+  color: var(--biru-700);
+  border-color: var(--biru-300);
 }
 
 .btn-garis:hover {
-  background: var(--hijau-100);
+  background: var(--biru-100);
 }
 
 .btn-bahaya {
@@ -266,9 +271,9 @@ small {
 }
 
 .alert-sukses {
-  background: var(--hijau-100);
-  border-color: var(--hijau-500);
-  color: var(--hijau-900);
+  background: var(--biru-100);
+  border-color: var(--biru-700);
+  color: var(--biru-900);
 }
 
 .alert-gagal,
@@ -279,9 +284,9 @@ small {
 }
 
 .alert-info {
-  background: #eff6ff;
-  border-color: #3b82f6;
-  color: #1d4ed8;
+  background: var(--oranye-100);
+  border-color: var(--oranye-500);
+  color: var(--oranye-900);
 }
 
 /* ---------- Ringkasan & pencarian ---------- */
@@ -313,7 +318,7 @@ small {
 .ringkasan strong {
   font-size: 24px;
   font-weight: 800;
-  color: var(--hijau-700);
+  color: var(--biru-700);
 }
 
 .toolbar {
@@ -371,13 +376,13 @@ table {
 }
 
 thead th {
-  background: var(--hijau-100);
-  color: var(--hijau-900);
+  background: var(--biru-100);
+  color: var(--biru-900);
   text-align: left;
   padding: 12px 14px;
   font-size: 14px;
   font-weight: 700;
-  border-bottom: 2px solid var(--hijau-300);
+  border-bottom: 2px solid var(--biru-300);
 }
 
 tbody td {
@@ -391,7 +396,7 @@ tbody tr:last-child td {
 }
 
 tbody tr:hover {
-  background: var(--hijau-50);
+  background: var(--biru-50);
 }
 
 td.no {
@@ -436,25 +441,27 @@ tr.baris-kosong td,
 }
 
 .badge-tersedia {
-  background: var(--hijau-400);
-  color: var(--hijau-900);
+  background: var(--biru-100);
+  color: var(--biru-700);
+  border-color: var(--biru-300);
 }
 
 .badge-dipesan {
-  background: var(--putih);
-  color: var(--hijau-900);
-  border-color: var(--hijau-500);
+  background: var(--oranye-100);
+  color: var(--oranye-900);
+  border-color: var(--oranye-400);
 }
 
 .badge-perawatan {
-  background: #eef3ef;
-  color: #587063;
-  border-color: #d4dfd8;
+  background: #f1f5f9;
+  color: #475569;
+  border-color: #cbd5e1;
 }
 
 .badge-selesai {
-  background: var(--hijau-100);
-  color: var(--hijau-700);
+  background: #dcfce7;
+  color: #166534;
+  border-color: #86efac;
 }
 
 .badge-batal {
@@ -504,19 +511,19 @@ textarea {
   font: inherit;
   color: var(--teks);
   background: var(--putih);
-  border: 1.5px solid var(--hijau-300);
+  border: 1.5px solid var(--biru-300);
   border-radius: 8px;
 }
 
 input:focus,
 select:focus,
 textarea:focus {
-  border-color: var(--hijau-700);
-  outline: 3px solid var(--hijau-200);
+  border-color: var(--biru-700);
+  outline: 3px solid var(--biru-200);
 }
 
 select:disabled {
-  background: var(--hijau-50);
+  background: var(--biru-50);
   color: var(--teks-redup);
 }
 
@@ -535,8 +542,8 @@ select:disabled {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: var(--hijau-100);
-  border: 1px solid var(--hijau-300);
+  background: var(--oranye-100);
+  border: 1px solid var(--oranye-300);
   border-radius: 8px;
   padding: 12px 16px;
   margin-bottom: 16px;
@@ -545,12 +552,12 @@ select:disabled {
 .estimasi strong {
   font-size: 20px;
   font-weight: 800;
-  color: var(--hijau-700);
+  color: var(--oranye-900);
 }
 
 .kosong-blok {
   background: var(--putih);
-  border: 1px dashed var(--hijau-300);
+  border: 1px dashed var(--biru-300);
   border-radius: var(--radius);
   padding: 32px;
   text-align: center;
@@ -566,7 +573,7 @@ body.login-page,
   align-items: center;
   justify-content: center;
   padding: 16px;
-  background: var(--hijau-50);
+  background: var(--biru-50);
 }
 
 .login-box,
@@ -575,6 +582,7 @@ body.login-page,
   max-width: 360px;
   background: var(--putih);
   border: 1px solid var(--garis);
+  border-top: 4px solid var(--oranye-400);
   border-radius: 12px;
   padding: 28px 24px;
 }
@@ -584,7 +592,7 @@ body.login-page,
   margin: 0 0 18px;
   font-size: 22px;
   text-align: center;
-  color: var(--hijau-900);
+  color: var(--biru-700);
 }
 
 .login-box input[type="text"],
@@ -597,8 +605,8 @@ body.login-page,
   padding: 11px 14px;
   border: 0;
   border-radius: 8px;
-  background: var(--hijau-400);
-  color: var(--hijau-900);
+  background: var(--oranye-400);
+  color: var(--oranye-900);
   font: inherit;
   font-size: 14px;
   font-weight: 700;
@@ -606,7 +614,7 @@ body.login-page,
 }
 
 .login-box input[type="submit"]:hover {
-  background: var(--hijau-500);
+  background: var(--oranye-500);
 }
 
 /* ---------- Layar kecil ---------- */
@@ -623,7 +631,7 @@ body.login-page,
     top: 100%;
     z-index: 20;
     background: var(--putih);
-    border-bottom: 2px solid var(--hijau-200);
+    border-bottom: 2px solid var(--biru-200);
     padding: 12px 20px 16px;
     flex-direction: column;
     align-items: flex-start;
