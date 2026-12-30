@@ -1,5 +1,4 @@
 <?php
-// edit_lapangan.php - Form ubah data lapangan
 require_once __DIR__ . "/auth.php";
 require_once __DIR__ . "/koneksi.php";
 require_once __DIR__ . "/fungsi.php";
@@ -22,7 +21,6 @@ if (!$data) {
     redirect("data_lapangan.php");
 }
 
-// Bila validasi sebelumnya gagal, tampilkan isian terakhir pengguna
 $old = ambil_old();
 if ($old) {
     $data = array_merge($data, $old);
