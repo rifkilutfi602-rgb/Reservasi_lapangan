@@ -1,10 +1,9 @@
 <?php
-// form_lapangan.php - Form tambah lapangan
 require_once __DIR__ . "/auth.php";
 require_once __DIR__ . "/koneksi.php";
 require_once __DIR__ . "/fungsi.php";
 
-$data = ambil_old(); // isian sebelumnya bila validasi gagal
+$data = ambil_old();
 $mode = "tambah";
 
 $judul = "Tambah Lapangan";
