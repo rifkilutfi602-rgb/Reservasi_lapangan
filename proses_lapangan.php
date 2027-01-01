@@ -1,5 +1,4 @@
 <?php
-// proses_lapangan.php - Memvalidasi form lapangan, lalu INSERT (tambah) atau UPDATE (ubah)
 require_once __DIR__ . "/auth.php";
 require_once __DIR__ . "/koneksi.php";
 require_once __DIR__ . "/fungsi.php";
@@ -8,7 +7,6 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST") {
     redirect("data_lapangan.php");
 }
 
-// 1. Ambil data
 $id            = $_POST["id"] ?? "";
 $mode_ubah     = $id !== "";
 $nama_lapangan = trim($_POST["nama_lapangan"] ?? "");
@@ -20,7 +18,6 @@ if ($mode_ubah && (!ctype_digit((string) $id) || (int) $id <= 0)) {
     redirect("data_lapangan.php");
 }
 
-// 2. Validasi di sisi server
 $errors = [];
 
 if ($nama_lapangan === "") {
@@ -47,7 +44,6 @@ if (!empty($errors)) {
     redirect($alamat_form);
 }
 
-// 3. Simpan ke database
 $harga_int = (int) $harga;
 
 if ($mode_ubah) {
@@ -67,7 +63,6 @@ if (mysqli_stmt_execute($stmt)) {
     redirect("data_lapangan.php");
 }
 
-// Gagal: 1062 = nama lapangan duplikat
 $kode_error = mysqli_stmt_errno($stmt);
 mysqli_stmt_close($stmt);
 simpan_old($_POST);
