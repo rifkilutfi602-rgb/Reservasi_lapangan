@@ -1,5 +1,5 @@
 <?php
-// data_lapangan.php - Menampilkan daftar lapangan
+
 require_once __DIR__ . "/auth.php";
 require_once __DIR__ . "/koneksi.php";
 require_once __DIR__ . "/fungsi.php";
@@ -10,14 +10,12 @@ if (!$hasil) {
 }
 $jumlah = mysqli_num_rows($hasil);
 
-// Ringkasan jumlah lapangan per status
 $ringkas = ["Tersedia" => 0, "Perawatan" => 0];
 $q = mysqli_query($koneksi, "SELECT status, COUNT(*) AS jml FROM lapangan GROUP BY status");
 while ($r = mysqli_fetch_assoc($q)) {
     $ringkas[$r["status"]] = (int) $r["jml"];
 }
 
-// Reservasi aktif hari ini
 $hari_ini = date("Y-m-d");
 $q = mysqli_query($koneksi, "SELECT COUNT(*) AS jml FROM reservasi WHERE tanggal = '$hari_ini' AND status = 'Dipesan'");
 $reservasi_hari_ini = (int) mysqli_fetch_assoc($q)["jml"];

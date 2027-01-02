@@ -1,6 +1,5 @@
 <?php
-// _form_lapangan.php - Form yang dipakai bersama oleh form_lapangan.php (tambah) dan edit_lapangan.php (ubah)
-// Variabel dari pemanggil: $data (array isian) dan $mode ("tambah" atau "ubah")
+
 ?>
 <form action="proses_lapangan.php" method="post" class="form kartu-form" novalidate>
     <?php if ($mode === "ubah") { ?>
